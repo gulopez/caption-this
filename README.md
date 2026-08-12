@@ -1,7 +1,8 @@
 # GitHub for Developers
 
 - Class Date: THIS-DATE
-- Facilitator: @gulopezDemo git tool merge
+- Facilitator: @gulopezDemo git tool merge Fixed
+
 
 ## Talk to Us!!
 
