@@ -1,7 +1,7 @@
 # GitHub for Developers
 
 - Class Date: THIS-DATE
-- Facilitator: @gulopezMaster
+- Facilitator: @gulopezSecond Developer making a change
 
 ## Talk to Us!!
 
