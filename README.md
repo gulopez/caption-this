@@ -3,6 +3,7 @@
 - Class Date: THIS-DATE
 - Facilitator: @gulopezSecond Developer making a change 2
 
+
 ## Talk to Us!!
 
 If you have a question, or need assistance during class, **please create an issue and mention your teacher!**.
